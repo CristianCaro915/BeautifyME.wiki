@@ -11,6 +11,8 @@ Process of designing BeautifyMe
 1. Automated tests
 
 
+Autor:
+
 |Nombre         | Correo                 |
 |---------------|------------------------|
 |Cristian Caro  | c.caro@uniandes.edu.co |
