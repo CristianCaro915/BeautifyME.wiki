@@ -5,7 +5,7 @@ List of User Stories
 * [List of User Stories](List-of-User-Stories)
 ------------------
 Final Mockups 
-* Diseño de Mockups
+* [Final Mockups ](Final-Mockups)
 ------------------
 Design API with Strapi
 * Design API with Strapi
