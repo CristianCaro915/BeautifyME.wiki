@@ -1,10 +1,10 @@
-Documentación de BeautifyMe
+Documentation of BeautifyMe
 
 |Nombre         | Correo                 |
 |---------------|------------------------|
 |Cristian Caro  | c.caro@uniandes.edu.co |
 
-Proceso de diseño de BeautifyMe
+Process of designing BeautifyMe
 
 1. Design Thinking
 1. List of user stories
