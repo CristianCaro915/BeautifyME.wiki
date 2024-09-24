@@ -22,19 +22,19 @@ Since the application is focused on development and testing, there is no need to
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Finding Available Beauty Professionals:** Customers often struggle to find available beauty professionals, especially on short notice or during peak times. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Inefficient Appointment Scheduling:** Traditional appointment booking often involves phone calls or in-person visits, which can lead to errors, double bookings, or &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lengthy wait times. For service providers, managing appointments manually can be a cumbersome task, especially for those with high customer volumes.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Inefficient Appointment Scheduling:** Traditional appointment booking often involves phone calls or in-person visits, which can lead to errors, double bookings, or lengthy wait times. For service providers, managing appointments manually can be a cumbersome task, especially for those with high customer volumes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Lack of Information About Service Quality and Pricing:** Customers frequently have little information about the quality of services offered by different beauty &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;professionals or the costs involved.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Lack of Information About Service Quality and Pricing:** Customers frequently have little information about the quality of services offered by different beauty professionals or the costs involved.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Managing Cancellations and No-Shows:** Cancellations and no-shows are major issues for beauty service providers, leading to lost revenue and inefficient time &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;management. Clients may forget appointments or cancel at the last minute, leaving time slots unfilled.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Managing Cancellations and No-Shows:** Cancellations and no-shows are major issues for beauty service providers, leading to lost revenue and inefficient time management. Clients may forget appointments or cancel at the last minute, leaving time slots unfilled.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Limited Marketing and Exposure for Independent Professionals:** Independent beauty professionals and small salons often have limited resources for marketing and &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;struggle to reach a broader audience. They may rely heavily on word-of-mouth referrals, which can restrict their business growth.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Limited Marketing and Exposure for Independent Professionals:** Independent beauty professionals and small salons often have limited resources for marketing and struggle to reach a broader audience. They may rely heavily on word-of-mouth referrals, which can restrict their business growth.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Difficulty Coordinating Group Bookings:** Booking services for events or group sessions (such as weddings or spa days with friends) can be challenging due to the need &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for multiple simultaneous appointments, often requiring back-and-forth communication with service providers.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Difficulty Coordinating Group Bookings:** Booking services for events or group sessions (such as weddings or spa days with friends) can be challenging due to the need for multiple simultaneous appointments, often requiring back-and-forth communication with service providers.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Inaccessibility for New Clients:** New clients looking for beauty services in a new area may find it challenging to discover reputable salons or independent providers &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;without prior knowledge or recommendations.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Inaccessibility for New Clients:** New clients looking for beauty services in a new area may find it challenging to discover reputable salons or independent providers without prior knowledge or recommendations.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Inability to Track Service History**: Clients may want to keep track of their past appointments, favorite styles, or products used, but often rely on memory or physical &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;notes, which can be unreliable or cumbersome.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• **Inability to Track Service History**: Clients may want to keep track of their past appointments, favorite styles, or products used, but often rely on memory or physical notes, which can be unreliable or cumbersome.
 
 
 
