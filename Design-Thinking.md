@@ -122,6 +122,7 @@ Subsequently, in convergence, the team evaluates and selects the most promising 
   - Allow group package booking for events 
   - Developing an integrated voice assistant
   - Offer a virtual simulator for makeovers
+  - Bit coin feature for payment
 
 - Convergence
   - Online reservation for beauty services
@@ -232,61 +233,79 @@ Classify the ideas that come from convergence in order to assign them to the 4 c
 
       &nbsp;&nbsp;&nbsp;5.2.1. Allow them to customize a personal page as ‘business page’ to call attention
 
-      &nbsp;&nbsp;&nbsp;5.2.2. Use mail notifications
+      &nbsp;&nbsp;&nbsp;5.2.2. Ignore independent professionals
 
-      &nbsp;&nbsp;&nbsp;5.2.3. Write the services to attend on a notes book
+      &nbsp;&nbsp;&nbsp;5.2.3. Offer more visibility to independent professionals
 
-      &nbsp;&nbsp;&nbsp;5.2.4. Work on how to have better memory
+      &nbsp;&nbsp;&nbsp;5.2.4. Create a new app for independent professionals
 
-   5.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
+      &nbsp;&nbsp;&nbsp;5.2.5. Keep independent professionals just on social media
 
-2. Scheduling
+   5.3. **Solutions**: Beauty professionals gain access to a larger pool of potential clients actively seeking services. The app can highlight top-rated providers, offer promotional tools, and allow professionals to showcase their expertise, significantly increasing their visibility and attracting new customers.
 
-   2.1. **Problem**: Inefficient Appointment Scheduling
+6. Group Bookings
 
-   2.2. **Alternatives**:
+   6.1. **Problem**: Difficulty Coordinating Group Bookings
 
-      &nbsp;&nbsp;&nbsp;2.2.1. Use google Calendar
+   6.2. **Alternatives**:
 
-      &nbsp;&nbsp;&nbsp;2.2.2. Use mail notifications
+      &nbsp;&nbsp;&nbsp;6.2.1. Do not allow it
 
-      &nbsp;&nbsp;&nbsp;2.2.3. Write the services to attend on a notes book
+      &nbsp;&nbsp;&nbsp;6.2.2. Regulate the amount of people
 
-      &nbsp;&nbsp;&nbsp;2.2.4. Work on how to have better memory
+      &nbsp;&nbsp;&nbsp;6.2.3. Regulate the types of services that can book as a group
 
-   2.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
+   6.3. **Solutions**: The app simplifies group bookings by allowing users to schedule multiple appointments at once, coordinating with various professionals as needed. It provides options for group discounts and ensures all services are synchronized, making it easy for organizers to plan events without hassle.
 
-2. Scheduling
+7. New Clients
 
-   2.1. **Problem**: Inefficient Appointment Scheduling
+   7.1. **Problem**: Inaccessibility for New Clients
 
-   2.2. **Alternatives**:
+   7.2. **Alternatives**:
 
-      &nbsp;&nbsp;&nbsp;2.2.1. Use google Calendar
+      &nbsp;&nbsp;&nbsp;7.2.1. Use map oriented features to identify good beauty salons for new users
 
-      &nbsp;&nbsp;&nbsp;2.2.2. Use mail notifications
+      &nbsp;&nbsp;&nbsp;7.2.2. Create relevant filters based on customers interests
 
-      &nbsp;&nbsp;&nbsp;2.2.3. Write the services to attend on a notes book
+      &nbsp;&nbsp;&nbsp;7.2.3. Build a simple interface 
 
-      &nbsp;&nbsp;&nbsp;2.2.4. Work on how to have better memory
+   7.3. **Solutions**: With geolocation features, the app helps new clients find nearby service providers quickly, offering filters for services, prices, and ratings. This makes it easy for users unfamiliar with the area to find and book quality services with confidence.
 
-   2.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
+8. Service History
 
-2. Scheduling
+   8.1. **Problem**: Inability to Track Service History
 
-   2.1. **Problem**: Inefficient Appointment Scheduling
+   8.2. **Alternatives**:
 
-   2.2. **Alternatives**:
+      &nbsp;&nbsp;&nbsp;8.2.1. Do not track service history
 
-      &nbsp;&nbsp;&nbsp;2.2.1. Use google Calendar
+      &nbsp;&nbsp;&nbsp;8.2.2. Track service history but just show last 3 or 5 services taken
 
-      &nbsp;&nbsp;&nbsp;2.2.2. Use mail notifications
+      &nbsp;&nbsp;&nbsp;8.2.3. Use recommendations based on past services used
 
-      &nbsp;&nbsp;&nbsp;2.2.3. Write the services to attend on a notes book
+   8.3. **Solutions**: The app offers a personal dashboard where users can view their service history, keep notes on specific treatments, and save their favorite styles or professionals. This ensures they have easy access to past information for future reference.
 
-      &nbsp;&nbsp;&nbsp;2.2.4. Work on how to have better memory
+## Business Questions
 
-   2.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
+- Type 1
+  - How many services are being reserved during the weekend?
+  - What are the most common phone references that use the app?
+  - How many services are being reserved between 5:00pm and 8:00pm?
+- Type 2
+  - How many clicks are needed to reach the reservation feature?
+  - Which type of notifications are being clicked more often by the users?
+- Type 3
+  - What is the frequency of each payment option used by clients during a week?
+  - Which of the filters displayed are the most used by clients?
+  - How many times a week a professional receives a service cancelation or no show up?
+- Type 4
+  - During which time frames are users usually creating reservations?
+  - What kind of beauty services are the most used in a week?
+  - What are the less likeable services offered by each business? (and the most likeable too)
+- Type 5
+  - Group booking
+  - Bit coin feature
+  - Information based on ¿do people always stick to a safe salon or how often do they change?, ¿Reasons to change, come back when?
 
 
 # Prototype
@@ -294,7 +313,48 @@ Classify the ideas that come from convergence in order to assign them to the 4 c
 
 > **Actions:** Rapid prototypes are created that can be physical or digital, depending on the type of product or service. These prototypes allow the feasibility of ideas to be evaluated and their potential to solve the users' problem.
 
+## Access to prototype
+
+Go visit here: [Go to figma](https://www.figma.com/design/22crsiYZ54k2Nn402m72s6/BeautifyMe?node-id=3-1643&t=8bNvNAdLCqqoy6uG-1)
+
 ## Development
+
+### Colour Palette
+
+Buttons
+
+![image](https://github.com/user-attachments/assets/4b66931d-6843-40b7-88f5-73d5b90e3727)
+![image](https://github.com/user-attachments/assets/a00d6961-0430-4b2d-bd4a-9339a1ef1519)
+
+Text Fields
+
+![image](https://github.com/user-attachments/assets/9bc15ef7-a0ba-4ed4-97a0-0e97de5b6502)
+![image](https://github.com/user-attachments/assets/9f00e9b0-a5a8-4427-9bdf-a7e1c701a929)
+
+![image](https://github.com/user-attachments/assets/52f7d476-b061-4293-b03a-b74f57d29db5)
+![image](https://github.com/user-attachments/assets/d828d6d4-e9f3-41fa-9605-4168fbd4984d)
+
+Contrast on focus
+
+![image](https://github.com/user-attachments/assets/277c46fd-7c70-461e-9964-46d101e7f9fa)
+
+Background Colors
+
+![image](https://github.com/user-attachments/assets/9956de33-8596-4342-8b43-0c8694ad6cb2)
+![image](https://github.com/user-attachments/assets/00f091cf-34ae-477f-a43e-991d58d49748)
+
+### Fonts
+
+Titles
+
+![image](https://github.com/user-attachments/assets/8aff9922-f379-4d66-a877-c1fffdd90e9f)
+
+Text Fields
+
+![image](https://github.com/user-attachments/assets/3b89bde5-97af-4d10-b954-fe6136665228)
+
+![image](https://github.com/user-attachments/assets/8ac68f92-dd4a-4de4-bb4d-e6b062c57835)
+
 
 # Testing
 > **Purpose:** Testing the prototypes with users to obtain real feedback and validate the solutions.
