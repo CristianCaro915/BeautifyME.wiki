@@ -1,22 +1,22 @@
 Design Thinking
 * [Design Thinking](Design-Thinking)
 ------------------
-Listado de historias de usuario
-* Listado de historias de usuario
+List of User Stories
+* [List of User Stories](List-of-User-Stories)
 ------------------
-Diseño final de Mockups 
-* Diseño de Mockups 
+Final Mockups 
+* Diseño de Mockups
 ------------------
-Desarrollo del API en Strapi
-* Desarrollo del API en Strapi
+Design API with Strapi
+* Design API with Strapi
 ------------------
-Listado de funcionalidades de la app
-* Listado de funcionalidades de la app
+List of app features
+* List of app features
 ------------------
-Testing con XCUITest
-* Testing con XCUITest
+Testing with XCUITest
+* Testing with XCUITest
 ------------------
-Pruebas automatizadas
-* Pruebas automatizadas
+Automated Testing
+* Automated Testing
 ------------------
 
