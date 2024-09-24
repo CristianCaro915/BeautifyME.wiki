@@ -12,7 +12,9 @@ Summary of the idea behind Design Thinking
 
 > **Actions:** Engages directly with people to observe, interact and collect qualitative information. This may include interviews, direct observation and surveys. The goal is to generate empathy towards users.
 
-### Development
+## Development
+
+### Problem Definition
 
 Since the application is focused on development and testing, there is no need to create interviews about the focus group (businesses and personnel in the beauty sector). To do so, the different problems that can be encountered on a day-to-day basis for the beauty sector are raised:
 
@@ -39,9 +41,11 @@ Since the application is focused on development and testing, there is no need to
 
 > **Actions:** The information is organized and analyzed to identify patterns and draw conclusions about the key problems and opportunities. A clear and concise problem is formulated that reflects the needs of the user, known as a point of view (POV).
 
-### Development
+## Development
 
-What, How and Why methodology: It is a way of clearly understanding and communicating the purpose and functioning of an idea, project or product. It focuses on three levels of analysis to break down a complex concept, helping to structure thinking in a clear and strategic way.
+### What, How and Why methodology
+
+It is a way of clearly understanding and communicating the purpose and functioning of an idea, project or product. It focuses on three levels of analysis to break down a complex concept, helping to structure thinking in a clear and strategic way.
 
 * **What:** Define what you are offering or doing. This refers to the general description of the product, service or project.
 * **How:** Explain how it works or how we achieve it. Describe the processes, methods or technologies you use to deliver the “What.”
@@ -87,7 +91,10 @@ How? | She downloads the app and registers as a beauty service provider. She set
 Why? | She is looking for an efficient way to manage her business, without wasting time on phone calls or text messages to schedule appointments. The app offers her advanced management tools, allowing her to focus more on her work and less on the logistics of her schedule. Plus, the ability to attract new clients through promotions and stand out on the platform thanks to positive reviews helps her grow professionally.
 Who? | Independent Stylists and Barbers between 25-45 years old.
 
-General Customer Journey Map
+### General Customer Journey Map
+
+A Customer Journey Map is a visual tool that describes a customer’s interactions with a product or service over time. It details each stage of the customer’s journey, from first contact to the end of their experience, highlighting their emotions, pain points, and needs at each stage.
+
 ![Beauty Journey Map](https://github.com/user-attachments/assets/6c972da1-7a32-45d8-af35-78b93a574378)
 
 
@@ -96,7 +103,13 @@ General Customer Journey Map
 
 > **Actions:** Brainstorming sessions and other creative dynamics are held to generate ideas. The objective is to broaden the spectrum of possible solutions before selecting the most viable and attractive ones.
 
-### Development
+## Development
+
+### Divergence & Convergence process
+
+The divergence and convergence process is a key technique in the ideation phase of Design Thinking. During divergence, the team focuses on generating as many ideas as possible without worrying about their feasibility or limitations, encouraging creativity and exploration of solutions. This phase allows participants to think expansively and consider diverse and original options.
+
+Subsequently, in convergence, the team evaluates and selects the most promising ideas, filtering the solutions that best solve the problem. In this phase, those ideas that are feasible and aligned with the project objectives are grouped, prioritized and developed.
 
 - Divergence
   - Add a live video consultation feature
@@ -134,7 +147,7 @@ Classify the ideas that come from convergence in order to assign them to the 4 c
   - Beauty Subscription Program
   - Integrated Beauty Products Market
 
-Define the Empaty Maps
+### Define the Empaty Maps
 
 1. Laura: Married woman. 40 years old. Owner of a oil company who’s facing challenges every day with emergent technologies applied on vehicles.
  
@@ -149,7 +162,7 @@ Define the Empaty Maps
 1. Lucia: Independent stylist. 31 years old. Works by traveling a lot and being part of events such as parties, marriages, 15’s parties and other events.
 ![Beauty Empathy map3](https://github.com/user-attachments/assets/211dc0d3-2587-4cb0-a5c9-f0f4df89da4e)
 
-PAS (Problem Alternative Solution)
+### PAS (Problem Alternative Solution)
 
 1. Available Offer
 
@@ -281,11 +294,11 @@ PAS (Problem Alternative Solution)
 
 > **Actions:** Rapid prototypes are created that can be physical or digital, depending on the type of product or service. These prototypes allow the feasibility of ideas to be evaluated and their potential to solve the users' problem.
 
-### Development
+## Development
 
 # Testing
 > **Purpose:** Testing the prototypes with users to obtain real feedback and validate the solutions.
 
 > **Actions:** Testing is done with end users to see how they interact with the prototypes and to obtain insights on how to improve them. The process is iterative, which means that the results of the tests can lead to modifying the design and retesting.
 
-### Development
+## Development
