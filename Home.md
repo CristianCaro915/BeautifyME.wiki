@@ -7,9 +7,9 @@ Documentación de BeautifyMe
 Proceso de diseño de BeautifyMe
 
 1. Design Thinking
-1. Listado de historias de usuario
-1. Diseño de Mockups 
-1. Desarrollo del API en Strapi
-1. Listado de funcionalidades de la app
-1. Configuración de XCUITest
-1. Pruebas automatizadas
+1. List of user stories
+1. Mockup design
+1. API development in Strapi
+1. List of app functionalities
+1. XCUITest configuration
+1. Automated tests
