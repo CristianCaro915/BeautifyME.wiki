@@ -1,9 +1,5 @@
 Documentation of BeautifyMe
 
-|Nombre         | Correo                 |
-|---------------|------------------------|
-|Cristian Caro  | c.caro@uniandes.edu.co |
-
 Process of designing BeautifyMe
 
 1. Design Thinking
@@ -13,3 +9,8 @@ Process of designing BeautifyMe
 1. List of app functionalities
 1. XCUITest configuration
 1. Automated tests
+
+
+|Nombre         | Correo                 |
+|---------------|------------------------|
+|Cristian Caro  | c.caro@uniandes.edu.co |
