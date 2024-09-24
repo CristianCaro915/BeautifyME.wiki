@@ -136,17 +136,144 @@ Classify the ideas that come from convergence in order to assign them to the 4 c
 
 Define the Empaty Maps
 
-Laura: Married woman. 40 years old. Owner of a oil company who’s facing challenges every day with emergent technologies applied on vehicles. 
+1. Laura: Married woman. 40 years old. Owner of a oil company who’s facing challenges every day with emergent technologies applied on vehicles.
+ 
+![Beauty Empathy map1](https://github.com/user-attachments/assets/bf759695-07f2-4890-b96a-5afab51662f9)
 
+1. Carlos: CEO of a big company. 38 years old. Works full time every day. There’s a ton of stress in his work and he cannot relax at all.
+![Empathy map c caro](https://github.com/user-attachments/assets/13645f26-743a-46c2-9cd1-39a3398f150e)
 
-b.	Carlos: CEOb.	Carlos: CEO of a big company. 38 years old. Works full time every day. There’s a ton of stress in his work and he cannot relax at all.
-c.	Mariana: Works in CLARO call center and as freelancer. 26 years old. Has a lot of things to manage. Her free time is on freelancing and hanging out with friends when possible.
-d.	Jose: Just started working for a company of technology. 24 years old. Ready to date and meet a lot of people in his new environment. 
-e.	Lucia: Independent stylist. 31 years old. Works by traveling a lot and being part of events such as parties, marriages, 15’s parties and other events.
- of a big company. 38 years old. Works full time every day. There’s a ton of stress in his work and he cannot relax at all.
-c.	Mariana: Works in CLARO call center and as freelancer. 26 years old. Has a lot of things to manage. Her free time is on freelancing and hanging out with friends when possible.
-d.	Jose: Just started working for a company of technology. 24 years old. Ready to date and meet a lot of people in his new environment. 
-e.	Lucia: Independent stylist. 31 years old. Works by traveling a lot and being part of events such as parties, marriages, 15’s parties and other events.
+1. Jose: Just started working for a company of technology. 24 years old. Ready to date and meet a lot of people in his new environment. 
+![Beauty Empathy map2](https://github.com/user-attachments/assets/1b38c89d-e9e4-4935-ac51-38f4555cf990)
+
+1. Lucia: Independent stylist. 31 years old. Works by traveling a lot and being part of events such as parties, marriages, 15’s parties and other events.
+![Beauty Empathy map3](https://github.com/user-attachments/assets/211dc0d3-2587-4cb0-a5c9-f0f4df89da4e)
+
+PAS (Problem Alternative Solution)
+
+1. Available Offer
+
+   1.1. **Problem**: Finding Available Beauty Professionals
+
+   1.2. **Alternatives**:
+
+      &nbsp;&nbsp;&nbsp;1.1.1. Search near your area more businesses
+
+      &nbsp;&nbsp;&nbsp;1.1.2. Talk to the beauty professionals with a lot of time behind
+
+      &nbsp;&nbsp;&nbsp;1.1.3. Asking friends who live near about recommendations of beauty professionals
+
+   1.3. **Solutions**: The app aggregates the availability of various beauty professionals in one platform, allowing customers to quickly search, compare, and book appointments based on real-time availability. Users can see open slots immediately, filter by service type or location, and make a reservation with just a few taps.
+
+2. Scheduling
+
+   2.1. **Problem**: Inefficient Appointment Scheduling
+
+   2.2. **Alternatives**:
+
+      &nbsp;&nbsp;&nbsp;2.2.1. Use google Calendar
+
+      &nbsp;&nbsp;&nbsp;2.2.2. Use mail notifications
+
+      &nbsp;&nbsp;&nbsp;2.2.3. Write the services to attend on a notes book
+
+      &nbsp;&nbsp;&nbsp;2.2.4. Work on how to have better memory
+
+   2.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
+
+3. Service Quality and Pricing
+
+   3.1. **Problem**: Lack of Information About Service Quality and Pricing
+
+   3.2. **Alternatives**:
+
+      &nbsp;&nbsp;&nbsp;3.2.1. Ask for prices between different businesses
+
+      &nbsp;&nbsp;&nbsp;3.2.2. Ask friends about how much they pay and how good a place is
+
+      &nbsp;&nbsp;&nbsp;3.2.3. Search on google what is the average price of some specific service
+
+      &nbsp;&nbsp;&nbsp;3.2.4. Ask influencers where they get done so well
+
+   3.3. **Solutions**: Your app features detailed profiles for each service provider, including reviews, ratings, price lists, and portfolio galleries showcasing their work. Customers can read feedback from other users, compare prices, and see examples of previous work, helping them choose the right professional with confidence.
+
+4. Cancellations and No-Shows
+
+   4.1. **Problem**: Managing Cancellations and No-Shows
+
+   4.2. **Alternatives**:
+
+      &nbsp;&nbsp;&nbsp;4.2.1. Banning users that cancel more than 3 services a week
+
+      &nbsp;&nbsp;&nbsp;4.2.2. Make users pay when they cancel within 1 hour of the service
+
+      &nbsp;&nbsp;&nbsp;4.2.3. Pay in advance for the service
+
+   4.3. **Solutions**: The app includes automated reminders and notifications for upcoming appointments, reducing the likelihood of forgotten bookings. It also allows providers to set cancellation policies and fees, encouraging clients to adhere to their commitments. Payment in advance could be implemented.
+
+5. Independent Professionals
+
+   5.1. **Problem**: Limited Marketing and Exposure for Independent Professionals
+
+   5.2. **Alternatives**:
+
+      &nbsp;&nbsp;&nbsp;5.2.1. Allow them to customize a personal page as ‘business page’ to call attention
+
+      &nbsp;&nbsp;&nbsp;5.2.2. Use mail notifications
+
+      &nbsp;&nbsp;&nbsp;5.2.3. Write the services to attend on a notes book
+
+      &nbsp;&nbsp;&nbsp;5.2.4. Work on how to have better memory
+
+   5.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
+
+2. Scheduling
+
+   2.1. **Problem**: Inefficient Appointment Scheduling
+
+   2.2. **Alternatives**:
+
+      &nbsp;&nbsp;&nbsp;2.2.1. Use google Calendar
+
+      &nbsp;&nbsp;&nbsp;2.2.2. Use mail notifications
+
+      &nbsp;&nbsp;&nbsp;2.2.3. Write the services to attend on a notes book
+
+      &nbsp;&nbsp;&nbsp;2.2.4. Work on how to have better memory
+
+   2.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
+
+2. Scheduling
+
+   2.1. **Problem**: Inefficient Appointment Scheduling
+
+   2.2. **Alternatives**:
+
+      &nbsp;&nbsp;&nbsp;2.2.1. Use google Calendar
+
+      &nbsp;&nbsp;&nbsp;2.2.2. Use mail notifications
+
+      &nbsp;&nbsp;&nbsp;2.2.3. Write the services to attend on a notes book
+
+      &nbsp;&nbsp;&nbsp;2.2.4. Work on how to have better memory
+
+   2.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
+
+2. Scheduling
+
+   2.1. **Problem**: Inefficient Appointment Scheduling
+
+   2.2. **Alternatives**:
+
+      &nbsp;&nbsp;&nbsp;2.2.1. Use google Calendar
+
+      &nbsp;&nbsp;&nbsp;2.2.2. Use mail notifications
+
+      &nbsp;&nbsp;&nbsp;2.2.3. Write the services to attend on a notes book
+
+      &nbsp;&nbsp;&nbsp;2.2.4. Work on how to have better memory
+
+   2.3. **Solutions**: The app automates appointment scheduling, providing a seamless experience for both clients and service providers. Customers can easily book, reschedule, or cancel appointments, while providers get a streamlined view of their schedules. This minimizes booking errors, optimizes time management, and reduces administrative workload.
 
 
 # Prototype
