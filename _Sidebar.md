@@ -8,7 +8,7 @@ Final Mockups
 * [Final Mockups ](Final-Mockups)
 ------------------
 App Architecture
-* [App Architecture](Design-API-with-Strapi)
+* [App Architecture](App-Architecture)
 ------------------
 List of app features
 * List of app features
