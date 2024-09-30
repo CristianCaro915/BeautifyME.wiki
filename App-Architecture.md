@@ -1,4 +1,4 @@
-# Design API with Strapi
+# App Architecture
 
 
 ## Architecture Explanation
