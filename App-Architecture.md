@@ -32,4 +32,6 @@ The way the flow works is: From the users device the app will be executed. The f
 ![image](https://github.com/user-attachments/assets/c50f80fa-5679-4045-ae9e-519a55fcb610)
 
 
-## Strapi configuration
+## Strapi Class Definition
+
+
