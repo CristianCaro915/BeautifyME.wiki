@@ -7,8 +7,8 @@ List of User Stories
 Final Mockups 
 * [Final Mockups ](Final-Mockups)
 ------------------
-Design API with Strapi
-* [Design API with Strapi](Design-API-with-Strapi)
+App Architecture
+* [App Architecture](Design-API-with-Strapi)
 ------------------
 List of app features
 * List of app features
