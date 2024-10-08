@@ -6,25 +6,27 @@ Go visit here for more detail: [Go to figma](https://www.figma.com/design/22crsi
 
 Vista MockUp | Vista Implementada
 -- | --
-![LogIn](https://github.com/user-attachments/assets/0792b895-f7af-41ee-a173-2eb58329fe5e)| vista
+![LogIn](https://github.com/user-attachments/assets/0792b895-f7af-41ee-a173-2eb58329fe5e)| ![Captura de pantalla 2024-10-07 a las 11 09 11 p  m](https://github.com/user-attachments/assets/3a26b50e-ec08-4a88-9b3d-e7378f4da983)
+
 
 * Signup
 
 Vista MockUp | Vista Implementada
 -- | --
-![SignUp](https://github.com/user-attachments/assets/04979fbf-df15-4f48-a389-2d61d0e76dfd) | vista
+![SignUp](https://github.com/user-attachments/assets/04979fbf-df15-4f48-a389-2d61d0e76dfd) | ![Captura de pantalla 2024-10-07 a las 11 14 59 p  m](https://github.com/user-attachments/assets/ddfe12fe-a336-412d-b147-918af6555c5d)
 
 * Forget Password
 
 Vista MockUp | Vista Implementada
 -- | --
-![ForgotPassword](https://github.com/user-attachments/assets/74205305-5094-4942-8b30-9be05af62059) | vista
+![ForgotPassword](https://github.com/user-attachments/assets/74205305-5094-4942-8b30-9be05af62059) | ![Captura de pantalla 2024-10-07 a las 11 20 19 p  m](https://github.com/user-attachments/assets/71643673-263b-48de-8d63-651b1e4da134)
 
 * Reset Password
 
 Vista MockUp | Vista Implementada
 -- | --
-![ResetPassword](https://github.com/user-attachments/assets/fd053e7d-c3cf-4d1e-9afd-6d58c069eb5b)| vista
+![ResetPassword](https://github.com/user-attachments/assets/fd053e7d-c3cf-4d1e-9afd-6d58c069eb5b)| ![Captura de pantalla 2024-10-07 a las 11 21 55 p  m](https://github.com/user-attachments/assets/b81566df-65f1-4e81-a659-277c7c96faf8)
+
 
 * HomePage
 
@@ -78,7 +80,8 @@ Vista MockUp | Vista Implementada
 
 Vista MockUp | Vista Implementada
 -- | --
-![ProfilePage](https://github.com/user-attachments/assets/909fc0d0-1533-4a62-8ae0-9fd808f794a2) | vista
+![ProfilePage](https://github.com/user-attachments/assets/909fc0d0-1533-4a62-8ae0-9fd808f794a2) | ![Captura de pantalla 2024-10-07 a las 11 05 16 p  m](https://github.com/user-attachments/assets/93ce625c-ad39-4bc5-b8b6-34cddfea2566)
+
 
 * Favourites
 
