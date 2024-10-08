@@ -30,15 +30,16 @@ Vista MockUp | Vista Implementada
 
 * HomePage
 
-Vista MockUp | Vista Implementada
--- | --
-![Home](https://github.com/user-attachments/assets/5cfa7c9c-e002-45d1-9830-f8d6a31c56cd) | vista
+Vista MockUp | Vista Implementada | Otra perspectiva
+-- | -- | --
+![Home](https://github.com/user-attachments/assets/5cfa7c9c-e002-45d1-9830-f8d6a31c56cd) | ![Captura de pantalla 2024-10-08 a las 12 11 31 a  m](https://github.com/user-attachments/assets/24e138d7-82ca-4450-b7a5-8af26a011a00) | ![Captura de pantalla 2024-10-08 a las 12 12 30 a  m](https://github.com/user-attachments/assets/b202424f-9d71-4faa-ac23-05cc96d848f1)
+
 
 * SearchPage
 
 Vista MockUp | Vista Implementada
 -- | --
-![SearchPage](https://github.com/user-attachments/assets/ce923d69-bc06-4cf7-9665-1fb5f32416d3)| vista
+![SearchPage](https://github.com/user-attachments/assets/ce923d69-bc06-4cf7-9665-1fb5f32416d3)| ![Captura de pantalla 2024-10-08 a las 12 14 12 a  m](https://github.com/user-attachments/assets/21a99234-2974-4e45-a5d0-d4641b982da3)
 
 * NeabyMap
 
@@ -54,38 +55,34 @@ Vista MockUp | Vista Implementada
 
 * Business Details
 
-Vista MockUp | Vista Implementada
--- | --
-![BusinessDetailed](https://github.com/user-attachments/assets/db2f34f4-2b4c-4039-bda0-c6389ba96ebc)| vista
+Vista MockUp | Vista Implementada | Otra perspectiva | Otra otra
+-- | -- | -- | --
+![BusinessDetailed](https://github.com/user-attachments/assets/db2f34f4-2b4c-4039-bda0-c6389ba96ebc)| ![Captura de pantalla 2024-10-08 a las 1 01 30 a  m](https://github.com/user-attachments/assets/94b420cf-4aad-468e-89bd-4b66cba1cd59) | ![Captura de pantalla 2024-10-08 a las 1 01 49 a  m](https://github.com/user-attachments/assets/3a013d3d-4bd8-412f-b3a3-7c92d4bb623e) | ![Captura de pantalla 2024-10-08 a las 1 01 59 a  m](https://github.com/user-attachments/assets/b4d6a977-be67-4fb0-a29e-11dc3f330224)
+
 
 * Service List
 
 Vista MockUp | Vista Implementada
 -- | --
-![ServiceList](https://github.com/user-attachments/assets/d7462174-36c0-4eec-9c0d-495608eee50d)| vista
+![ServiceList](https://github.com/user-attachments/assets/d7462174-36c0-4eec-9c0d-495608eee50d)| ![Captura de pantalla 2024-10-08 a las 12 10 32 a  m](https://github.com/user-attachments/assets/6b5c63b3-592b-4493-9645-7909bfff7635)
+
 
 * Booking
 
 Vista MockUp | Vista Implementada
 -- | --
-![Booking](https://github.com/user-attachments/assets/625f082d-c7e9-4709-af30-96e274440a19)| vista
+![Booking](https://github.com/user-attachments/assets/625f082d-c7e9-4709-af30-96e274440a19)| ![Captura de pantalla 2024-10-07 a las 11 59 49 p  m](https://github.com/user-attachments/assets/ea434fdd-032f-4f6e-b3fb-a99c78963ac7)
+
 
 * Checkout
 
 Vista MockUp | Vista Implementada
 -- | --
-![Checkout](https://github.com/user-attachments/assets/388bc26f-7aef-4a5f-83a0-afdae81b9de3) | vista
+![Checkout](https://github.com/user-attachments/assets/388bc26f-7aef-4a5f-83a0-afdae81b9de3) | ![Captura de pantalla 2024-10-07 a las 11 51 35 p  m](https://github.com/user-attachments/assets/5d62cb62-d972-4ffd-90f4-b1f9928d1d06)
+
 
 * Profile
 
 Vista MockUp | Vista Implementada
 -- | --
 ![ProfilePage](https://github.com/user-attachments/assets/909fc0d0-1533-4a62-8ae0-9fd808f794a2) | ![Captura de pantalla 2024-10-07 a las 11 05 16 p  m](https://github.com/user-attachments/assets/93ce625c-ad39-4bc5-b8b6-34cddfea2566)
-
-
-* Favourites
-
-Vista MockUp | Vista Implementada
--- | --
-![FavouritesPage](https://github.com/user-attachments/assets/9ff62b7f-2a83-4359-8655-93a6ca9b5704)| vista
-
