@@ -49,9 +49,11 @@ Vista MockUp | Vista Implementada
 
 * NearbyMapDetailed
 
-Vista MockUp | Vista Implementada
--- | --
-![NeabyMapDetailed](https://github.com/user-attachments/assets/7ccb93cc-a51d-40b7-906e-f551056426b6)| vista
+Vista MockUp | Vista Implementada | otra perspectiva
+-- | -- | --
+![NeabyMapDetailed](https://github.com/user-attachments/assets/7ccb93cc-a51d-40b7-906e-f551056426b6)| ![Captura de pantalla 2024-10-08 a las 1 24 14 a  m](https://github.com/user-attachments/assets/4284ec8e-4d92-4f8e-8f0b-3efec60c95c4) | ![Captura de pantalla 2024-10-08 a las 1 24 44 a  m](https://github.com/user-attachments/assets/7fa9298a-347b-4dba-b4b0-7e7e29a7339d)
+
+
 
 * Business Details
 
