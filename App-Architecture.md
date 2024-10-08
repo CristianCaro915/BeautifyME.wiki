@@ -61,3 +61,18 @@ The way the flow works is: From the users device the app will be executed. The f
 ### User
 
 ![Captura de pantalla 2024-10-08 a las 1 30 38 a  m](https://github.com/user-attachments/assets/78c2569a-31cb-44bf-9722-6f1ec6e5598b)
+
+### Roles Definition
+
+![Captura de pantalla 2024-10-08 a las 1 32 03 a  m](https://github.com/user-attachments/assets/3d31b3f4-b65f-46a7-a526-67629ee06f48)
+
+* businessAdmin:
+* client:
+* public:
+
+### Assets Deployment
+
+![Captura de pantalla 2024-10-08 a las 1 34 21 a  m](https://github.com/user-attachments/assets/eafcf0fe-f40a-4733-a673-3fe0e7e3aa64)
+
+
+Images and icons are deployed locally in 'Media Library'
