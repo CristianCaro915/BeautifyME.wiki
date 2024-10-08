@@ -34,4 +34,30 @@ The way the flow works is: From the users device the app will be executed. The f
 
 ## Strapi Class Definition
 
+### Business
 
+![Captura de pantalla 2024-10-08 a las 1 28 55 a  m](https://github.com/user-attachments/assets/b66529ff-e58c-42ff-80de-8101e6249780)
+
+### Comment
+
+![Captura de pantalla 2024-10-08 a las 1 29 11 a  m](https://github.com/user-attachments/assets/8d14067e-414e-4495-85e3-6f64fd179217)
+
+### Employee
+
+![Captura de pantalla 2024-10-08 a las 1 29 33 a  m](https://github.com/user-attachments/assets/f9a49ea4-2fc1-4ac9-a37b-fc4721fb19cf)
+
+### Invoice
+
+![Captura de pantalla 2024-10-08 a las 1 29 47 a  m](https://github.com/user-attachments/assets/a47fde74-3c08-4b5d-a109-35691cd78990)
+
+### Reservation
+
+![Captura de pantalla 2024-10-08 a las 1 30 01 a  m](https://github.com/user-attachments/assets/01b7afe3-a7b7-49bf-a1b3-630e33746581)
+
+### Service
+
+![Captura de pantalla 2024-10-08 a las 1 30 24 a  m](https://github.com/user-attachments/assets/c8cc9efe-e590-4c07-9c37-2dfd48bbd232)
+
+### User
+
+![Captura de pantalla 2024-10-08 a las 1 30 38 a  m](https://github.com/user-attachments/assets/78c2569a-31cb-44bf-9722-6f1ec6e5598b)
