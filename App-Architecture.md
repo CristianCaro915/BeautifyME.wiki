@@ -7,16 +7,75 @@
 
 The MVVM (Model-View-ViewModel) architecture separates the user interface logic (View) from the business logic (Model) through an intermediary called ViewModel. The Model contains the application logic and data, the ViewModel acts as a bridge between the Model and the View, handling the presentation logic, and the View is responsible for displaying the data and capturing user interactions. In this architecture, the ViewModel exposes the data and commands needed for the user interface, allowing the View to automatically bind them through data binding mechanisms.
 
-![MVVM_](https://github.com/user-attachments/assets/4dbd9ee0-edc5-4506-aa62-0c67880b7e3e)
+* Model: Represents the business logic, data, and any interaction with external services (such as databases or APIs). The Model has no knowledge of the user interface or how the data is represented.
+* View: This is the graphical interface with which the user interacts. It represents the data provided by the ViewModel and reflects any changes to it. The View is "passive," meaning it should not contain business or data manipulation logic.
+* ViewModel: This acts as an intermediary between the View and the Model. It contains the presentation logic, formats the data so that the View can display it, and handles events from the View (such as user actions). The ViewModel has no direct reference to the View, allowing for easy unit testing without the need for a graphical interface.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4dbd9ee0-edc5-4506-aa62-0c67880b7e3e" alt="MVVM in theory" />
+</p>
+
+* View aware of ViewModel: The View observes changes in the ViewModel. When an observable property in the ViewModel changes, the View is automatically updated to reflect those changes.
+* ViewModel aware of Model: The ViewModel is responsible for managing the application's data and therefore interacts directly with the Model to obtain or manipulate data. However, the Model is not aware of the ViewModel, maintaining a clear separation of responsibilities.
+* Model unaware of ViewModel and View: The Model is completely independent of the UI logic. It only provides data and executes business logic, but has no reference or dependency to the ViewModel or View.
+
+The way it can be shown in BeautifyMe is based on the folders and logic management. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1152cf04-6f25-41bb-a3f3-427fb802836d" alt="MVVM in practice" width="300" />
+</p>
 
 
 ## Patterns & Styles
 
 ### Singleton
 
+The Singleton design pattern ensures that a class has a single instance and provides a global access point to it. This is useful when you need to control access to a shared resource, such as a database connection or application configuration. By using this pattern, you avoid creating multiple instances, thus ensuring that all parts of your application work with the same instance and maintain a consistent state.
+
+```
+class SessionManager: ObservableObject {
+    // Atributes for the class
+    
+    // Shared instance of session manager
+    static let shared = SessionManager()
+    
+    // Singleton
+    private init() {}
+```
+The session manager contains the information of the user in session. That way, every time a user logsIn or SignsIn, the session manager updates it attributes to keep track of the user data and role. Based on the role the user can perform different actions in the app and has access to different features. For example, a client cannot create businesses but a business owner can. Continuing with the singleton, the usage of private init allows the app to just instantiate the class once, which means, no other object from the class session manager will be created in the whole app life cycle.  
+
+
 ### Observer
 
 The Observer pattern is reflected in MVVM when the View subscribes to changes in the ViewModel. When the ViewModel's data changes, the View is automatically updated, thanks to data binding and change notifications issued by the ViewModel. This creates a reactive relationship between the View and the ViewModel, where the View "observes" the state of the ViewModel and reacts to any changes without the need for manual intervention, following the principle of reactivity that characterizes the Observer pattern.
+
+The way it works is that a viewmodel needs to have Published attributes and be an ObservableObject for the view to react on time once those attributes change. In this case, there is a viewmodel which will manage a list of services of type Service and businesses of type Business. The idea is to fetch the data to fill those list in the viewmodel and set a view to display those objects. The view model can be defined as:
+```
+class ExampleVM: ObservableObject {
+    @Published var services: [Service] = []
+    @Published var businesses: [Business] = []
+
+    // Methods such as fecthBusinesses or fetchServices 
+```
+Then, a view is needed to display some information about the lists of objects (businesses and services). First, the view must observe the viewmodel created before to know where to be looking in order to react. Second, the view needs to show 
+```
+struct HomeView: View {
+    // Attributes
+    @StateObject private var viewModel = ExampleVM()
+    
+    // View Definition 
+    var body: some View {
+
+        // Show the name of the first business
+        Text(viewmodel.businesses[0].name)
+        
+        // Show the name of each service from the viewmodel list of services
+        ForEach(viewModel.services, id: \.self) { service in
+            Text(service.name)
+        }
+    }
+}
+```
 
 ## App Architecture
 
@@ -37,7 +96,6 @@ The way the flow works is: From the users device the app will be executed. The f
 ### Business
 
 ![Captura de pantalla 2024-10-21 a las 9 39 09 p  m](https://github.com/user-attachments/assets/d610a328-d389-4b30-ba3f-274ef5805611)
-
 
 ### Comment
 
