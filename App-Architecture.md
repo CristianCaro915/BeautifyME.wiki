@@ -65,24 +65,42 @@ The way the flow works is: From the users device the app will be executed. The f
 
 ### Roles Definition
 
+There were roles defined for the app. The idea, is that some roles have an specific access to resources from the app, that way, any user cannot do whatever he wants. When roles are defined in Strapi each Class/ContentClass created has routes for petitions such as; Create, Edit, Delete, Get. Even though, some petitions to specific classes can be denied by admin of Strapi app. In this case, these are the three roles defined for the app:
+
 ![Captura de pantalla 2024-10-08 a las 1 32 03 a  m](https://github.com/user-attachments/assets/3d31b3f4-b65f-46a7-a526-67629ee06f48)
 
-* businessAdmin
+Now the permissions given to each role based on the app needs:
 
-Business
-Service
-Comment
-Employee
-Invoice
-Reservation
-User
+- businessAdmin
+  - Business: Create, Edit, Delete, Get
+  - Service: Create, Edit, Delete, Get
+  - Comment: Get
+  - Employee: Create, Edit, Delete, Get
+  - Invoice: Get
+  - Reservation: Delete, Get 
+  - User: Delete/me, Get/me
 
-* client:
-* public:
+- client
+  - Business: Get
+  - Service: Get
+  - Comment: Create, Edit, Delete, Get
+  - Employee: Get
+  - Invoice: Create, Get
+  - Reservation: Create, Edit, Delete, Get. //edit not implemented yet
+  - User: Delete/me, Get/me
+
+- public
+  - Business: Get
+  - Service: Get
+  - Comment: Get
+  - Employee: Get
+  - Invoice: Get
+  - Reservation: Get
+  - User: Create
 
 ### Assets Deployment
 
-Images and icons are deployed locally in 'Media Library', which is a service provided by strapi. That way the images are locally accessible.
+Images and icons are deployed locally in 'Media Library', which is a service provided by strapi. That way the images are locally accessible while Strapi service is running.
 
 ![Captura de pantalla 2024-10-08 a las 1 34 21 a  m](https://github.com/user-attachments/assets/eafcf0fe-f40a-4733-a673-3fe0e7e3aa64)
 
