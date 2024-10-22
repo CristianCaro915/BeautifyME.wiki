@@ -36,43 +36,54 @@ The way the flow works is: From the users device the app will be executed. The f
 
 ### Business
 
-![Captura de pantalla 2024-10-08 a las 1 28 55 a  m](https://github.com/user-attachments/assets/b66529ff-e58c-42ff-80de-8101e6249780)
+![Captura de pantalla 2024-10-21 a las 9 39 09 p  m](https://github.com/user-attachments/assets/d610a328-d389-4b30-ba3f-274ef5805611)
+
 
 ### Comment
 
-![Captura de pantalla 2024-10-08 a las 1 29 11 a  m](https://github.com/user-attachments/assets/8d14067e-414e-4495-85e3-6f64fd179217)
+![Captura de pantalla 2024-10-21 a las 9 39 34 p  m](https://github.com/user-attachments/assets/51f4fbd6-c9d0-43eb-98d5-9caea265fa5b)
 
 ### Employee
 
-![Captura de pantalla 2024-10-08 a las 1 29 33 a  m](https://github.com/user-attachments/assets/f9a49ea4-2fc1-4ac9-a37b-fc4721fb19cf)
+![Captura de pantalla 2024-10-21 a las 9 39 53 p  m](https://github.com/user-attachments/assets/5b6e13f7-8690-4afd-91c5-b43cb4ca1736)
 
 ### Invoice
 
-![Captura de pantalla 2024-10-08 a las 1 29 47 a  m](https://github.com/user-attachments/assets/a47fde74-3c08-4b5d-a109-35691cd78990)
+![Captura de pantalla 2024-10-21 a las 9 40 25 p  m](https://github.com/user-attachments/assets/854873be-15e2-469b-8e1c-5238cc07a312)
 
 ### Reservation
 
-![Captura de pantalla 2024-10-08 a las 1 30 01 a  m](https://github.com/user-attachments/assets/01b7afe3-a7b7-49bf-a1b3-630e33746581)
+![Captura de pantalla 2024-10-21 a las 9 40 40 p  m](https://github.com/user-attachments/assets/2ae254ed-1648-47df-baab-b5f40b35344a)
 
 ### Service
 
-![Captura de pantalla 2024-10-08 a las 1 30 24 a  m](https://github.com/user-attachments/assets/c8cc9efe-e590-4c07-9c37-2dfd48bbd232)
+![Captura de pantalla 2024-10-21 a las 9 40 57 p  m](https://github.com/user-attachments/assets/dd9e6ef2-1ac3-419e-a264-1397c148b135)
 
 ### User
 
-![Captura de pantalla 2024-10-08 a las 1 30 38 a  m](https://github.com/user-attachments/assets/78c2569a-31cb-44bf-9722-6f1ec6e5598b)
+![Captura de pantalla 2024-10-21 a las 9 41 11 p  m](https://github.com/user-attachments/assets/b44b98a5-3a70-42cb-b503-50e03b76a9ce)
 
 ### Roles Definition
 
 ![Captura de pantalla 2024-10-08 a las 1 32 03 a  m](https://github.com/user-attachments/assets/3d31b3f4-b65f-46a7-a526-67629ee06f48)
 
-* businessAdmin:
+* businessAdmin
+
+Business
+Service
+Comment
+Employee
+Invoice
+Reservation
+User
+
 * client:
 * public:
 
 ### Assets Deployment
 
+Images and icons are deployed locally in 'Media Library', which is a service provided by strapi. That way the images are locally accessible.
+
 ![Captura de pantalla 2024-10-08 a las 1 34 21 a  m](https://github.com/user-attachments/assets/eafcf0fe-f40a-4733-a673-3fe0e7e3aa64)
 
 
-Images and icons are deployed locally in 'Media Library'
