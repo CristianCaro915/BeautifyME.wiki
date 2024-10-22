@@ -42,7 +42,7 @@ class SessionManager: ObservableObject {
     // Singleton
     private init() {}
 ```
-The session manager contains the information of the user in session. That way, every time a user logsIn or SignsIn, the session manager updates it attributes to keep track of the user data and role. Based on the role the user can perform different actions in the app and has access to different features. For example, a client cannot create businesses but a business owner can. Continuing with the singleton, the usage of private init allows the app to just instantiate the class once, which means, no other object from the class session manager will be created in the whole app life cycle.  
+The session manager contains the information of the user in session. That way, every time a user logsIn or SignsIn, the session manager updates it attributes to keep track of the user data and role. Based on the role the user can perform different actions in the app and has access to different features. For example, a client cannot create businesses but a business owner can. Continuing with the singleton, the usage of private init allows the app to just instantiate the class once, which means, no other object from the class session manager will be created in the whole app lifecycle.  
 
 
 ### Observer
@@ -76,6 +76,8 @@ struct HomeView: View {
     }
 }
 ```
+In this case, the Text elements have an specific content that comes from the viewmodel defined earlier. Even though, if the content of the list of businesses and/or services changes because a new fetch was activated by any user action (like a click on a button) then, the view will be updated. The viewmodel was defined as an StateObject, which is a type of property that ensures that an instance of a ViewModel or other observable object remains alive and managed by SwiftUI throughout the lifecycle of the view.
+
 
 ## App Architecture
 
