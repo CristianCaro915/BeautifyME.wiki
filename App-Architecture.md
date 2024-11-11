@@ -136,18 +136,18 @@ Now the permissions given to each role based on the app needs:
   - Service: Create, Edit, Delete, Get
   - Comment: Get
   - Employee: Create, Edit, Delete, Get
-  - Invoice: Get
-  - Reservation: Delete, Get 
-  - User: Delete/me, Get/me
+  - Invoice: Create, Edit, Delete, Get
+  - Reservation: Edit, Delete, Get
+  - User: Delete/me, Edit/me, Get/me
 
 - client
   - Business: Get
   - Service: Get
   - Comment: Create, Edit, Delete, Get
   - Employee: Get
-  - Invoice: Create, Get
-  - Reservation: Create, Edit, Delete, Get. //edit not implemented yet
-  - User: Delete/me, Get/me
+  - Invoice: Get
+  - Reservation: Create, Edit, Delete, Get
+  - User: Delete/me, Edit/me, Get/me
 
 - public
   - Business: Get
@@ -160,7 +160,7 @@ Now the permissions given to each role based on the app needs:
 
 ### Assets Deployment
 
-Images and icons are deployed locally in 'Media Library', which is a service provided by strapi. That way the images are locally accessible while Strapi service is running.
+Images and icons are deployed locally in 'Media Library', which is a service provided by strapi. That way the images are locally accessible while Strapi service is running. That way, the URLs related to the instances of a class only exists in strapi.
 
 ![Captura de pantalla 2024-10-08 a las 1 34 21 a  m](https://github.com/user-attachments/assets/eafcf0fe-f40a-4733-a673-3fe0e7e3aa64)
 
