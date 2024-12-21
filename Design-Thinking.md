@@ -3,7 +3,7 @@ Description of the Design Thinking process
 The Design Thinking process is a user-centered approach that fosters innovation through empathy, problem definition, ideation, prototyping, and testing solutions. In mobile app development, this process is crucial as it allows for a deep understanding of user needs and behaviors, ensuring solutions are relevant and effective. By involving users at every stage, from initial research to final testing, Design Thinking helps identify opportunities for improvement, quickly iterate on ideas, and design intuitive, functional apps that deliver exceptional experiences.
 
 Summary of the idea behind Design Thinking
-1. [Empathize](https://github.com/CristianCaro915/BeautifyME/wiki/App-Architecture#strapi-class-definition): Know the user and their context.
+1. [Empathize](https://github.com/CristianCaro915/BeautifyME/wiki/Design-Thinking#empathize): Know the user and their context.
 1. [Define](https://github.com/CristianCaro915/BeautifyME/wiki/Design-Thinking#define): Delimit the problem to be solved.
 1. [Ideate](https://github.com/CristianCaro915/BeautifyME/wiki/Design-Thinking#ideate): Generate creative ideas.
 1. [Prototype](https://github.com/CristianCaro915/BeautifyME/wiki/Design-Thinking#prototype): Create preliminary versions of the ideas.
