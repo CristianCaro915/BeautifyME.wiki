@@ -1,5 +1,5 @@
 Home
-* [Home](wiki)
+* [Home](https://github.com/CristianCaro915/BeautifyME/wiki)
 ------------------
 Design Thinking
 * [Design Thinking](Design-Thinking)
