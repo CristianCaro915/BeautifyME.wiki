@@ -78,6 +78,75 @@ struct HomeView: View {
 ```
 In this case, the Text elements have an specific content that comes from the viewmodel defined earlier. Even though, if the content of the list of businesses and/or services changes because a new fetch was activated by any user action (like a click on a button) then, the view will be updated. The viewmodel was defined as an StateObject, which is a type of property that ensures that an instance of a ViewModel or other observable object remains alive and managed by SwiftUI throughout the lifecycle of the view.
 
+### Factory
+
+The Factory pattern is used to flexibly create objects without exposing the instantiation process to the client. The ViewModel handles the creation of Location and MKPlacemark objects within its methods. The ViewModel instantiates Location (a custom object) from the data obtained from the search. Additionally, it creates MKPlacemark in the getDestinationRoute() method to represent the source and destination location.
+
+```
+func getDestinationRoute(from userLocation: CLLocationCoordinate2D, to destination:CLLocationCoordinate2D,
+                             completion: @escaping(MKRoute)-> Void){
+        let userPlaceMark = MKPlacemark(coordinate: userLocation)
+        let destinationPlaceMark = MKPlacemark(coordinate: destination)
+        let request = MKDirections.Request()
+        request.source = MKMapItem(placemark: userPlaceMark)
+        request.destination = MKMapItem(placemark: destinationPlaceMark)
+        ...
+        }
+    }
+```
+
+
+In the selectLocation() method when creating a new Location instance and in getDestinationRoute() when creating an MKPlacemark to represent locations.
+
+```
+func selectLocation(_ location:MKLocalSearchCompletion){
+        locationSearch(forLocalSearchCompletion: location){response, error in
+            if let error = error{
+                print("DEBUG: Location search failed with error \(error.localizedDescription)")
+                self.locationError = true
+                return //because we wanna go out the function
+            } else { self.locationError = false }
+            guard let item = response?.mapItems.first //map item where we can get coords
+            else {return}
+            ...
+            let coordinate = item.placemark.coordinate
+            self.selectedLocation = Location(title: location.title, coordinate: coordinate) //save value
+            ...
+        }
+    }
+```
+
+### Strategy
+
+The Strategy pattern allows you to change the behavior of a class at runtime. In this case, you could say that it is being applied implicitly, as the ViewModel selects different strategies for finding locations and getting directions depending on the data and user interactions.
+
+In the selectLocation() and getDestinationRoute() methods, the ViewModel manages the behavior of finding locations and calculating routes, depending on conditions (for example, whether a location is selected or whether directions between two points are desired).
+
+```
+func getDestinationRoute(from userLocation: CLLocationCoordinate2D, to destination:CLLocationCoordinate2D,
+                             completion: @escaping(MKRoute)-> Void){
+        ...
+        let directions = MKDirections(request: request)
+        //API creates the route with the info of request
+        directions.calculate{response, error in
+            if let error = error{
+                print("DEBUG: Failed to get directions with error \(error)")
+                return //go out the function
+            }
+            guard let route = response?.routes.first else {return}//the first one is usually the fastest
+            self.configureTime(with: route.expectedTravelTime)
+            print("DEBUG: The route for this travel is: \(route.steps)")
+            for step in route.steps{
+                if step.instructions != "" && step.instructions != " "{
+                    print("DEBUG: Instruction: \(step.instructions)")
+                    self.instructions.append(step.instructions)
+                }
+            }
+            //print("DEBUG: Final instructions list: \(self.instructions)")
+            completion(route)
+        }
+    }
+```
 
 ## App Architecture
 
