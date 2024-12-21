@@ -13,9 +13,6 @@ App Architecture
 List of app features
 * [List of app features](List-of-App-Features)
 ------------------
-Testing with XCUITest
-* Testing with XCUITest
-------------------
 Automated Testing
 * Automated Testing
 ------------------
