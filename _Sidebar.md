@@ -1,3 +1,6 @@
+Home
+* [Home](wiki)
+------------------
 Design Thinking
 * [Design Thinking](Design-Thinking)
 ------------------
