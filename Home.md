@@ -7,7 +7,7 @@ Process of designing BeautifyMe
 3. [Mockup design](Final-Mockups): Create mockups to understand how the app will be develop and use those prototypes to design the app later on.
 4. [API development in Strapi](App-Architecture): Define the backend and way of managing relations between clases, images and the whole app architecture.
 5. [List of app functionalities](List-of-App-Features): All the functionalities designed for the app based on a list of actions a user can do while using the app. It includes both roles; user and business admin.
-6. Automated tests: In this section is described how the testing was done. From unit and components testing to end-to-end testing for the app.
+6. [Automated tests](Automated-Testing): In this section is described how the testing was done. From unit and components testing to end-to-end testing for the app.
 
 
 Autor:
