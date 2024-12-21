@@ -14,6 +14,6 @@ List of app features
 * [List of app features](List-of-App-Features)
 ------------------
 Automated Testing
-* Automated Testing
+* [Automated Testing](Automated-Testing)
 ------------------
 
