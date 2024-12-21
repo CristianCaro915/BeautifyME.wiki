@@ -4,7 +4,7 @@ Monkey testing is a type of automated, random testing where the application is s
 
 The primary reason for conducting monkey tests is to uncover potential bugs and crashes that could occur from unexpected or erratic user actions. By simulating random inputs, monkey testing helps developers assess how the application behaves when subjected to unusual interactions. This type of testing is valuable for identifying edge cases, performance issues, and other vulnerabilities that might not be anticipated through more structured test cases. Although not focused on checking specific functionalities, monkey testing can provide insight into the overall stability and robustness of the application.
 
-xcmonkey will run on different devices and it includes multiple types of actions such as; click, swap, tap, etc.. in different directions/locations. Those locations are referenced as X,Y coordinates and if the action lasts some specific time it will be referenced too.
+xcmonkey will run on different devices and it includes multiple types of actions such as; click, swap, tap, etc.. in different directions/locations. Those locations are referenced as X,Y coordinates and if the action lasts some specific time it will be referenced too. To use [xcmonkey](https://github.com/testableapple/xcmonkey), it needs to be installed in the project. 
 
 * Static move example: 
 
