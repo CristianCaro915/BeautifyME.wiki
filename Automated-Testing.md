@@ -4,7 +4,7 @@ Monkey testing is a type of automated, random testing where the application is s
 
 The primary reason for conducting monkey tests is to uncover potential bugs and crashes that could occur from unexpected or erratic user actions. By simulating random inputs, monkey testing helps developers assess how the application behaves when subjected to unusual interactions. This type of testing is valuable for identifying edge cases, performance issues, and other vulnerabilities that might not be anticipated through more structured test cases. Although not focused on checking specific functionalities, monkey testing can provide insight into the overall stability and robustness of the application.
 
-xcmonkey will run on different devices and it includes multiple types of actions such as; click, swap, tap, etc.. in different directions/locations. Those locations are referenced as X,Y coordinates and if the action lasts some specific time it will be referenced too. To use [xcmonkey](https://github.com/testableapple/xcmonkey), it needs to be installed in the project. 
+To use [xcmonkey](https://github.com/testableapple/xcmonkey), it needs to be installed in the project. xcmonkey will run on different devices and it includes multiple types of actions such as; click, swap, tap, etc.. in different directions/locations. Those locations are referenced as X,Y coordinates and if the action lasts some specific time it will be referenced too. 
 
 * Static move example: 
 
@@ -24,7 +24,7 @@ xcmonkey will run on different devices and it includes multiple types of actions
 }
 ```
 
-How to know which devices can be tested
+To know which devices can be tested excute:
 
 ```
 xcrun simctl list
@@ -36,7 +36,7 @@ The last command will show a list of all the devices allowed by xcmonkey to be t
 idb list-targets
 ```
 
-The devices shown must have an 'activated' status, if not please active each device manually using this command:
+The devices shown must have an 'activated' status, if not please active each device manually using this command and the device ID:
 
 ```
 idb boot “device id”
@@ -44,7 +44,7 @@ idb boot “device id”
 
 Replace “device id” which the real ID of the device.
 
-Once all these steps were followed, it is possible to run the test. Open the app in Xcode and run the app before to make sure everything works correctly and there are no errors. After that, please replace the values needed and execute the following command:
+Once all these steps were followed, it is possible to run the monkey test. Open the app in Xcode and run the app before to make sure everything works correctly and there are no errors. After that, please replace the values needed and execute the following command:
 
 ```
 xcmonkey test --event-count 100 --bundle-id "com.Proyect.BeautifyMe" --udid "C3EA3293-49FE-4F0E-9041-0BB5CFEB37EC"
