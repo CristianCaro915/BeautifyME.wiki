@@ -60,7 +60,7 @@ Unit testing involves testing individual components or functions of a software a
 
 # Components Testing
 
-Component testing focuses on verifying the interactions between different objects or classes within an application. By creating objects from different classes and testing their relationships, developers can observe how changes in one object might affect others, especially when these objects are interconnected. This type of testing ensures that the components work together as expected and helps identify issues related to object dependencies and communication. The relations were defined in the [class diagram](https://github.com/CristianCaro915/BeautifyME/wiki/App-Architecture#class-diagram)
+Component testing focuses on verifying the interactions between different objects or classes within an application. By creating objects from different classes and testing their relationships, developers can observe how changes in one object might affect others, especially when these objects are interconnected. This type of testing ensures that the components work together as expected and helps identify issues related to object dependencies and communication. The relations were defined in the [class diagram](https://github.com/CristianCaro915/BeautifyME/wiki/App-Architecture#class-diagram).
 
 # End to End Testing
 
