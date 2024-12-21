@@ -4,6 +4,56 @@ Monkey testing is a type of automated, random testing where the application is s
 
 The primary reason for conducting monkey tests is to uncover potential bugs and crashes that could occur from unexpected or erratic user actions. By simulating random inputs, monkey testing helps developers assess how the application behaves when subjected to unusual interactions. This type of testing is valuable for identifying edge cases, performance issues, and other vulnerabilities that might not be anticipated through more structured test cases. Although not focused on checking specific functionalities, monkey testing can provide insight into the overall stability and robustness of the application.
 
+xcmonkey will run on different devices and it includes multiple types of actions such as; click, swap, tap, etc.. in different directions/locations. Those locations are referenced as X,Y coordinates and if the action lasts some specific time it will be referenced too.
+
+* Static move example: 
+
+```
+12:44:23.203: Tap: {
+  "x": 53,
+  "y": 749
+}
+```
+
+* Non-static move example:
+
+```
+12:44:24.355: Press (1.2s): {
+  "x": 143,
+  "y": 323
+}
+```
+
+How to know which devices can be tested
+
+```
+xcrun simctl list
+```
+
+The last command will show a list of all the devices allowed by xcmonkey to be tested but locally not all those devices are available, so to list the devices available:
+
+```
+idb list-targets
+```
+
+The devices shown must have an 'activated' status, if not please active each device manually using this command:
+
+```
+idb boot “device id”
+```
+
+Replace “device id” which the real ID of the device.
+
+Once all these steps were followed, it is possible to run the test. Open the app in Xcode and run the app before to make sure everything works correctly and there are no errors. After that, please replace the values needed and execute the following command:
+
+```
+xcmonkey test --event-count 100 --bundle-id "com.Proyect.BeautifyMe" --udid "C3EA3293-49FE-4F0E-9041-0BB5CFEB37EC"
+```
+
+* Event count: Number of random actions to generate
+* BundleId: Bundle ID defined on the Xcode platform to identify the app
+* udid: ID of the device that will be tested
+
 # Unit Testing
 
 Unit testing involves testing individual components or functions of a software application in isolation to ensure they work as expected. The tests can be classified into different types, such as black-box testing, where the internal structure of the component is not known, and white-box testing, which involves testing with knowledge of the internal logic and structure. The primary reason for unit testing is to detect bugs early in the development cycle and to verify that each component meets the acceptance criteria defined in user stories, ensuring the functionality aligns with the requirements.
