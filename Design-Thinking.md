@@ -364,3 +364,37 @@ Text Fields
 > **Actions:** Testing is done with end users to see how they interact with the prototypes and to obtain insights on how to improve them. The process is iterative, which means that the results of the tests can lead to modifying the design and retesting.
 
 ## Development
+
+In this case, the way to tested could not be user oriented but was simulated. In terms of UI, the testing was defined in [Automated Testing](Automated-Testing), which was based on having the UI elements defined when creating the mockups, using monkey testing to find errors when executing actions such as: click, drag, swipe, etc. Some test were defined based on the expected behaviour of the user. 
+
+So that, a postman collection was defined with this structure:
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/07ec8fcf-a922-4ab2-af2a-3510bd8c003b" alt="BeautifyMe" />
+</div>
+
+The four folders have a different content, let's dive in to understand them. 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0a3876b0-3ede-4f0f-8ab7-e961e7bd3192" alt="BeautifyMe" />
+  <img src="https://github.com/user-attachments/assets/90975925-0ca1-463a-8b99-6c00b676f6e8" alt="BeautifyMe" />
+  <img src="https://github.com/user-attachments/assets/27549622-aabd-468a-88fd-07f16d1b847c" alt="BeautifyMe" />
+</div>
+
+The first two folders will define what each user can do per logic class. On the left image it can be seen the 'business admin' folder, which represents the actions that a business owner can perform on the classes defined. For example, a business admin can see, create, edit and delete a business (as shown in the center picture), but can only see the comments given to a business (as can be seen in the right picture).  The 'client' folder will contain the same structure, showing all the logic classes and possible actions a client can do.
+
+For this two initial folders, the way to test it is playing around the permissions each role has. To see more information about permissions visit [roles definition](https://github.com/CristianCaro915/BeautifyME/wiki/App-Architecture#roles-definition)
+
+The last two folders are 'client flow' and 'business admin flow'. Each folder represents the ideal flow a normal user will do while using the app as a client or business owner. 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4d78754f-461c-4781-bfc8-f529aff2fa8f" alt="POST Create Auth User" />
+</div>
+
+For the first folder, a user will create an account, authenticate as client, see the services the app has, once the service the client want is identified, the client might search which business is more suitable for that service, then, once business is selected. On a business there are multiple employees, so the client might choose an employee, make the payment, and with that, the reservation is created. After the service is delivered to the client, the user could give a comment to the business. And with that, the flows ends and all the objects built will be deleted. 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/87702a22-bc93-416e-b842-c5d8ba4fd2ed" alt="POST Create Auth User" />
+</div>
+
+For the last folder, a user will create an account, authenticate as business owner, create his business, add services to the business created and add some employees to attend the services the business will be giving to clients. After a client creates a reservation, the business owner can manage the reservations his business has assigned, and after a payment is done, a invoice is created. At the end, the flows ends and all the objects built will be deleted. 
