@@ -377,9 +377,11 @@ The four folders have a different content, let's dive in to understand them.
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/0a3876b0-3ede-4f0f-8ab7-e961e7bd3192" alt="BeautifyMe" />
-  <img src="https://github.com/user-attachments/assets/90975925-0ca1-463a-8b99-6c00b676f6e8" alt="BeautifyMe" />
-  <img src="https://github.com/user-attachments/assets/27549622-aabd-468a-88fd-07f16d1b847c" alt="BeautifyMe" />
+  <img src="https://github.com/user-attachments/assets/de4555ed-9f0e-4fce-9b27-a62d17561b41" alt="BeautifyMe" />
+  <img src="https://github.com/user-attachments/assets/ca68b70f-2a8d-47cf-b7d0-7b46270df408" alt="BeautifyMe" />
 </div>
+
+
 
 The first two folders will define what each user can do per logic class. On the left image it can be seen the 'business admin' folder, which represents the actions that a business owner can perform on the classes defined. For example, a business admin can see, create, edit and delete a business (as shown in the center picture), but can only see the comments given to a business (as can be seen in the right picture).  The 'client' folder will contain the same structure, showing all the logic classes and possible actions a client can do.
 
